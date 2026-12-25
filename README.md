@@ -5,7 +5,7 @@ Sources personnelles pour [Aidoku](https://github.com/Aidoku/Aidoku), sans lien 
 Pour les recevoir avec leurs mises à jour, ajouter cette adresse dans Paramètres > Listes de sources :
 
 ```
-https://raw.githubusercontent.com/Wanis0/manga-sources/main/liste/index.min.json
+https://wanis0.github.io/manga-sources/liste/index.min.json
 ```
 
 ## Modifier une source
