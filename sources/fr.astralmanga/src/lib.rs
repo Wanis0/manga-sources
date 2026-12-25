@@ -1,7 +1,8 @@
 #![no_std]
 use aidoku::{
-	Chapter, ContentRating, DeepLinkHandler, DeepLinkResult, FilterValue, Listing, ListingProvider,
-	Manga, MangaPageResult, MangaStatus, Page, PageContent, Result, Source, Viewer,
+	Chapter, ContentRating, DeepLinkHandler, DeepLinkResult, FilterValue, ImageRequestProvider,
+	Listing, ListingProvider, Manga, MangaPageResult, MangaStatus, Page, PageContent, PageContext,
+	Result, Source, Viewer,
 	alloc::{String, Vec, string::ToString},
 	helpers::uri::QueryParameters,
 	imports::{net::Request, std::parse_date},
@@ -306,6 +307,13 @@ impl ListingProvider for AstralManga {
 	}
 }
 
+impl ImageRequestProvider for AstralManga {
+	fn get_image_request(&self, url: String, _context: Option<PageContext>) -> Result<Request> {
+		// pages also need the cookie that the site gives with the chapter, which is added by the app
+		Ok(Request::get(url)?.header("Referer", &format!("{BASE_URL}/")))
+	}
+}
+
 impl DeepLinkHandler for AstralManga {
 	fn handle_deep_link(&self, url: String) -> Result<Option<DeepLinkResult>> {
 		let Some((_, path)) = url.split_once("/manga/") else {
@@ -330,7 +338,12 @@ impl DeepLinkHandler for AstralManga {
 	}
 }
 
-register_source!(AstralManga, ListingProvider, DeepLinkHandler);
+register_source!(
+	AstralManga,
+	ListingProvider,
+	ImageRequestProvider,
+	DeepLinkHandler
+);
 
 #[cfg(test)]
 mod tests {
@@ -403,5 +416,23 @@ mod tests {
 			.unwrap();
 		println!("{} pages, {:?}", pages.len(), pages[0].content);
 		assert!(pages.len() > 3);
+
+		// unlike the app, the test runner doesn't keep cookies
+		let response = Request::get(chapters[1].url.clone().unwrap())
+			.unwrap()
+			.send()
+			.unwrap();
+		let cookie = response.get_header("Set-Cookie").unwrap();
+		let PageContent::Url(url, _) = &pages[0].content else {
+			panic!("not a url");
+		};
+		let status = AstralManga
+			.get_image_request(url.clone(), None)
+			.unwrap()
+			.header("Cookie", cookie.split(';').next().unwrap())
+			.send()
+			.unwrap()
+			.status_code();
+		assert_eq!(status, 200);
 	}
 }

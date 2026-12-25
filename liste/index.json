@@ -43,9 +43,9 @@
     {
       "id": "fr.astralmanga",
       "name": "Astral-Manga",
-      "version": 1,
-      "iconURL": "icons/fr.astralmanga-v1.png",
-      "downloadURL": "sources/fr.astralmanga-v1.aix",
+      "version": 2,
+      "iconURL": "icons/fr.astralmanga-v2.png",
+      "downloadURL": "sources/fr.astralmanga-v2.aix",
       "languages": [
         "fr"
       ],
