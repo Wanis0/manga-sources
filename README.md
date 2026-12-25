@@ -11,6 +11,10 @@ https://raw.githubusercontent.com/Wanis0/manga-sources/main/liste/index.min.json
 | Source | Site | Langue |
 | --- | --- | --- |
 | `fr.animesama` | anime-sama.tv (scans uniquement) | français |
+| `fr.astralmanga` | astral-manga.fr (sans les romans) | français |
+| `fr.lelscanvf` | lelscanfr.com | français |
+| `fr.scantradunion` | scantrad-union.com | français |
+| `fr.scanvf` | scan-vf.net | français |
 | `en.manga18club` | manga18.club (adulte) | anglais |
 | `en.omegascans` | omegascans.org (adulte, sans les romans) | anglais |
 
@@ -21,7 +25,8 @@ cargo install --git https://github.com/Aidoku/aidoku-rs aidoku-cli aidoku-test-r
 ```
 
 1. Modifier la source, puis la tester sur le vrai site avec `cargo test`. Les tests de `en.manga18club` échouent
-   sur le vrai site, car sa protection refuse l'outil de test.
+   sur le vrai site, car sa protection refuse l'outil de test. Ceux de `fr.lelscanvf` utilisent des pages d'exemple,
+   pour la même raison.
 2. Augmenter `version` dans `res/source.json`.
 3. Lancer `./publier.sh`, puis enregistrer et envoyer les changements.
 

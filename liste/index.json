@@ -39,6 +39,58 @@
       "contentRating": 0,
       "baseURL": "https://anime-sama.tv",
       "minAppVersion": "0.7.1"
+    },
+    {
+      "id": "fr.astralmanga",
+      "name": "Astral-Manga",
+      "version": 1,
+      "iconURL": "icons/fr.astralmanga-v1.png",
+      "downloadURL": "sources/fr.astralmanga-v1.aix",
+      "languages": [
+        "fr"
+      ],
+      "contentRating": 0,
+      "baseURL": "https://astral-manga.fr",
+      "minAppVersion": "0.7.1"
+    },
+    {
+      "id": "fr.lelscanvf",
+      "name": "Lelscan-VF",
+      "version": 1,
+      "iconURL": "icons/fr.lelscanvf-v1.png",
+      "downloadURL": "sources/fr.lelscanvf-v1.aix",
+      "languages": [
+        "fr"
+      ],
+      "contentRating": 0,
+      "baseURL": "https://www.lelscanfr.com",
+      "minAppVersion": "0.7.1"
+    },
+    {
+      "id": "fr.scantradunion",
+      "name": "Scantrad Union",
+      "version": 1,
+      "iconURL": "icons/fr.scantradunion-v1.png",
+      "downloadURL": "sources/fr.scantradunion-v1.aix",
+      "languages": [
+        "fr"
+      ],
+      "contentRating": 0,
+      "baseURL": "https://scantrad-union.com",
+      "minAppVersion": "0.7.1"
+    },
+    {
+      "id": "fr.scanvf",
+      "name": "Scan VF",
+      "version": 1,
+      "iconURL": "icons/fr.scanvf-v1.png",
+      "downloadURL": "sources/fr.scanvf-v1.aix",
+      "languages": [
+        "fr"
+      ],
+      "contentRating": 0,
+      "baseURL": "https://www.scan-vf.net",
+      "minAppVersion": "0.7.1"
     }
   ]
 }

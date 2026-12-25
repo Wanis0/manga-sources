@@ -1,0 +1,27 @@
+{
+	"info": {
+		"id": "fr.astralmanga",
+		"name": "Astral-Manga",
+		"version": 1,
+		"url": "https://astral-manga.fr",
+		"contentRating": 0,
+		"languages": [
+			"fr"
+		],
+		"minAppVersion": "0.7.1"
+	},
+	"listings": [
+		{
+			"id": "popularity",
+			"name": "Populaires"
+		},
+		{
+			"id": "publishDate",
+			"name": "Récents"
+		},
+		{
+			"id": "note",
+			"name": "Les mieux notés"
+		}
+	]
+}

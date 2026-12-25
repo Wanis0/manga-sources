@@ -1,0 +1,51 @@
+[
+	{
+		"type": "sort",
+		"id": "sort",
+		"title": "Trier par",
+		"canAscend": false,
+		"options": [
+			"Popularité",
+			"Date de publication",
+			"Date d'ajout",
+			"Note",
+			"Titre"
+		]
+	},
+	{
+		"type": "select",
+		"id": "status",
+		"title": "Statut",
+		"options": [
+			"Tous",
+			"En cours",
+			"Terminé",
+			"En pause",
+			"Annulé"
+		],
+		"ids": [
+			"",
+			"ON_GOING",
+			"COMPLETED",
+			"HIATUS",
+			"CANCELLED"
+		]
+	},
+	{
+		"type": "select",
+		"id": "type",
+		"title": "Type",
+		"options": [
+			"Tous",
+			"Manga",
+			"Manhwa",
+			"Manhua"
+		],
+		"ids": [
+			"",
+			"MANGA",
+			"MANHWA",
+			"MANHUA"
+		]
+	}
+]
