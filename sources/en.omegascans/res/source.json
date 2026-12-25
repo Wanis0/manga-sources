@@ -1,0 +1,27 @@
+{
+	"info": {
+		"id": "en.omegascans",
+		"name": "Omega Scans",
+		"version": 1,
+		"url": "https://omegascans.org",
+		"contentRating": 2,
+		"languages": [
+			"en"
+		],
+		"minAppVersion": "0.7.1"
+	},
+	"listings": [
+		{
+			"id": "latest",
+			"name": "Latest"
+		},
+		{
+			"id": "total_views",
+			"name": "Popular"
+		},
+		{
+			"id": "created_at",
+			"name": "New Series"
+		}
+	]
+}

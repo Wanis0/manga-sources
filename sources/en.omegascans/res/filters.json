@@ -1,0 +1,50 @@
+[
+	{
+		"type": "sort",
+		"id": "sort",
+		"title": "Sort",
+		"canAscend": true,
+		"options": [
+			"Latest",
+			"Views",
+			"Created",
+			"Title"
+		],
+		"default": {
+			"index": 0,
+			"ascending": false
+		}
+	},
+	{
+		"type": "select",
+		"id": "status",
+		"title": "Status",
+		"options": [
+			"All",
+			"Ongoing",
+			"Hiatus",
+			"Dropped",
+			"Completed"
+		]
+	},
+	{
+		"type": "multi-select",
+		"id": "tags",
+		"title": "Genres",
+		"isGenre": true,
+		"options": [
+			"Drama",
+			"Harem",
+			"Romance",
+			"Fantasy",
+			"MILF"
+		],
+		"ids": [
+			"2",
+			"8",
+			"1",
+			"3",
+			"16"
+		]
+	}
+]
